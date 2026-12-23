@@ -78,7 +78,7 @@ def format_activity_type(activity_type: str, activity_name: str = "") -> tuple[s
     if activity_name and "stretch" in activity_name.lower():
         return "Stretching", "Stretching"
 
-        allowed = ["Breathwork", "Relaxation", "Cardio", "Cycling", "Hiking", "Rowing", "Running", "Strength", "Stretching", "Swimming", "Walking", "Yoga/Pilates"]
+    allowed = ["Breathwork", "Relaxation", "Cardio", "Cycling", "Hiking", "Rowing", "Running", "Strength", "Stretching", "Swimming", "Walking", "Yoga/Pilates"]
     if activity_type not in allowed:
         activity_type = next((a for a in allowed if a in activity_type), "Other")
 
